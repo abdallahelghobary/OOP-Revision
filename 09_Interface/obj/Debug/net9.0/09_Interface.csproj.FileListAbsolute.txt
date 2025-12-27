@@ -1,0 +1,4 @@
+E:\c# file\OOP_PieceDev_Hisham\09_Interface\obj\Debug\net9.0\09_Interface.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\09_Interface\obj\Debug\net9.0\09_Interface.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\09_Interface\obj\Debug\net9.0\09_Interface.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\09_Interface\obj\Debug\net9.0\09_Interface.csproj.CoreCompileInputs.cache

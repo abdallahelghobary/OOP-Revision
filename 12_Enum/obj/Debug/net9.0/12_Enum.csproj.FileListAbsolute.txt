@@ -1,0 +1,14 @@
+E:\c# file\OOP_PieceDev_Hisham\12_Enum\bin\Debug\net9.0\12_Enum.exe
+E:\c# file\OOP_PieceDev_Hisham\12_Enum\bin\Debug\net9.0\12_Enum.deps.json
+E:\c# file\OOP_PieceDev_Hisham\12_Enum\bin\Debug\net9.0\12_Enum.runtimeconfig.json
+E:\c# file\OOP_PieceDev_Hisham\12_Enum\bin\Debug\net9.0\12_Enum.dll
+E:\c# file\OOP_PieceDev_Hisham\12_Enum\bin\Debug\net9.0\12_Enum.pdb
+E:\c# file\OOP_PieceDev_Hisham\12_Enum\obj\Debug\net9.0\12_Enum.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\12_Enum\obj\Debug\net9.0\12_Enum.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\12_Enum\obj\Debug\net9.0\12_Enum.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\12_Enum\obj\Debug\net9.0\12_Enum.csproj.CoreCompileInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\12_Enum\obj\Debug\net9.0\12_Enum.dll
+E:\c# file\OOP_PieceDev_Hisham\12_Enum\obj\Debug\net9.0\refint\12_Enum.dll
+E:\c# file\OOP_PieceDev_Hisham\12_Enum\obj\Debug\net9.0\12_Enum.pdb
+E:\c# file\OOP_PieceDev_Hisham\12_Enum\obj\Debug\net9.0\12_Enum.genruntimeconfig.cache
+E:\c# file\OOP_PieceDev_Hisham\12_Enum\obj\Debug\net9.0\ref\12_Enum.dll

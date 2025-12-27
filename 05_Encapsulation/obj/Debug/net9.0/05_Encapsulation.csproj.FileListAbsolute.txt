@@ -1,0 +1,14 @@
+E:\c# file\OOP_PieceDev_Hisham\05_Encapsulation\obj\Debug\net9.0\05_Encapsulation.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\05_Encapsulation\obj\Debug\net9.0\05_Encapsulation.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\05_Encapsulation\obj\Debug\net9.0\05_Encapsulation.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\05_Encapsulation\obj\Debug\net9.0\05_Encapsulation.csproj.CoreCompileInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\05_Encapsulation\bin\Debug\net9.0\05_Encapsulation.exe
+E:\c# file\OOP_PieceDev_Hisham\05_Encapsulation\bin\Debug\net9.0\05_Encapsulation.deps.json
+E:\c# file\OOP_PieceDev_Hisham\05_Encapsulation\bin\Debug\net9.0\05_Encapsulation.runtimeconfig.json
+E:\c# file\OOP_PieceDev_Hisham\05_Encapsulation\bin\Debug\net9.0\05_Encapsulation.dll
+E:\c# file\OOP_PieceDev_Hisham\05_Encapsulation\bin\Debug\net9.0\05_Encapsulation.pdb
+E:\c# file\OOP_PieceDev_Hisham\05_Encapsulation\obj\Debug\net9.0\05_Encapsulation.dll
+E:\c# file\OOP_PieceDev_Hisham\05_Encapsulation\obj\Debug\net9.0\refint\05_Encapsulation.dll
+E:\c# file\OOP_PieceDev_Hisham\05_Encapsulation\obj\Debug\net9.0\05_Encapsulation.pdb
+E:\c# file\OOP_PieceDev_Hisham\05_Encapsulation\obj\Debug\net9.0\05_Encapsulation.genruntimeconfig.cache
+E:\c# file\OOP_PieceDev_Hisham\05_Encapsulation\obj\Debug\net9.0\ref\05_Encapsulation.dll

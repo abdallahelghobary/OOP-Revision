@@ -1,0 +1,14 @@
+E:\c# file\OOP_PieceDev_Hisham\11_Struct\bin\Debug\net9.0\11_Struct.exe
+E:\c# file\OOP_PieceDev_Hisham\11_Struct\bin\Debug\net9.0\11_Struct.deps.json
+E:\c# file\OOP_PieceDev_Hisham\11_Struct\bin\Debug\net9.0\11_Struct.runtimeconfig.json
+E:\c# file\OOP_PieceDev_Hisham\11_Struct\bin\Debug\net9.0\11_Struct.dll
+E:\c# file\OOP_PieceDev_Hisham\11_Struct\bin\Debug\net9.0\11_Struct.pdb
+E:\c# file\OOP_PieceDev_Hisham\11_Struct\obj\Debug\net9.0\11_Struct.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\11_Struct\obj\Debug\net9.0\11_Struct.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\11_Struct\obj\Debug\net9.0\11_Struct.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\11_Struct\obj\Debug\net9.0\11_Struct.csproj.CoreCompileInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\11_Struct\obj\Debug\net9.0\11_Struct.dll
+E:\c# file\OOP_PieceDev_Hisham\11_Struct\obj\Debug\net9.0\refint\11_Struct.dll
+E:\c# file\OOP_PieceDev_Hisham\11_Struct\obj\Debug\net9.0\11_Struct.pdb
+E:\c# file\OOP_PieceDev_Hisham\11_Struct\obj\Debug\net9.0\11_Struct.genruntimeconfig.cache
+E:\c# file\OOP_PieceDev_Hisham\11_Struct\obj\Debug\net9.0\ref\11_Struct.dll

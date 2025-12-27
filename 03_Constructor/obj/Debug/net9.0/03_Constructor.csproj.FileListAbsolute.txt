@@ -1,0 +1,14 @@
+E:\c# file\OOP_PieceDev_Hisham\03_Constructor\obj\Debug\net9.0\03_Constructor.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\03_Constructor\obj\Debug\net9.0\03_Constructor.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\03_Constructor\obj\Debug\net9.0\03_Constructor.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\03_Constructor\obj\Debug\net9.0\03_Constructor.csproj.CoreCompileInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\03_Constructor\bin\Debug\net9.0\03_Constructor.exe
+E:\c# file\OOP_PieceDev_Hisham\03_Constructor\bin\Debug\net9.0\03_Constructor.deps.json
+E:\c# file\OOP_PieceDev_Hisham\03_Constructor\bin\Debug\net9.0\03_Constructor.runtimeconfig.json
+E:\c# file\OOP_PieceDev_Hisham\03_Constructor\bin\Debug\net9.0\03_Constructor.dll
+E:\c# file\OOP_PieceDev_Hisham\03_Constructor\bin\Debug\net9.0\03_Constructor.pdb
+E:\c# file\OOP_PieceDev_Hisham\03_Constructor\obj\Debug\net9.0\03_Constructor.dll
+E:\c# file\OOP_PieceDev_Hisham\03_Constructor\obj\Debug\net9.0\refint\03_Constructor.dll
+E:\c# file\OOP_PieceDev_Hisham\03_Constructor\obj\Debug\net9.0\03_Constructor.pdb
+E:\c# file\OOP_PieceDev_Hisham\03_Constructor\obj\Debug\net9.0\03_Constructor.genruntimeconfig.cache
+E:\c# file\OOP_PieceDev_Hisham\03_Constructor\obj\Debug\net9.0\ref\03_Constructor.dll

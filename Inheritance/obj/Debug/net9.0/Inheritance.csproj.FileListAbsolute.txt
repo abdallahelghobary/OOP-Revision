@@ -1,0 +1,14 @@
+E:\c# file\OOP_PieceDev_Hisham\Inheritance\bin\Debug\net9.0\Inheritance.exe
+E:\c# file\OOP_PieceDev_Hisham\Inheritance\bin\Debug\net9.0\Inheritance.deps.json
+E:\c# file\OOP_PieceDev_Hisham\Inheritance\bin\Debug\net9.0\Inheritance.runtimeconfig.json
+E:\c# file\OOP_PieceDev_Hisham\Inheritance\bin\Debug\net9.0\Inheritance.dll
+E:\c# file\OOP_PieceDev_Hisham\Inheritance\bin\Debug\net9.0\Inheritance.pdb
+E:\c# file\OOP_PieceDev_Hisham\Inheritance\obj\Debug\net9.0\Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\Inheritance\obj\Debug\net9.0\Inheritance.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\Inheritance\obj\Debug\net9.0\Inheritance.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\Inheritance\obj\Debug\net9.0\Inheritance.csproj.CoreCompileInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\Inheritance\obj\Debug\net9.0\Inheritance.dll
+E:\c# file\OOP_PieceDev_Hisham\Inheritance\obj\Debug\net9.0\refint\Inheritance.dll
+E:\c# file\OOP_PieceDev_Hisham\Inheritance\obj\Debug\net9.0\Inheritance.pdb
+E:\c# file\OOP_PieceDev_Hisham\Inheritance\obj\Debug\net9.0\Inheritance.genruntimeconfig.cache
+E:\c# file\OOP_PieceDev_Hisham\Inheritance\obj\Debug\net9.0\ref\Inheritance.dll

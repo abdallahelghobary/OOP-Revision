@@ -1,0 +1,14 @@
+E:\c# file\OOP_PieceDev_Hisham\04_Access_Modifires\bin\Debug\net9.0\04_Access_Modifires.exe
+E:\c# file\OOP_PieceDev_Hisham\04_Access_Modifires\bin\Debug\net9.0\04_Access_Modifires.deps.json
+E:\c# file\OOP_PieceDev_Hisham\04_Access_Modifires\bin\Debug\net9.0\04_Access_Modifires.runtimeconfig.json
+E:\c# file\OOP_PieceDev_Hisham\04_Access_Modifires\bin\Debug\net9.0\04_Access_Modifires.dll
+E:\c# file\OOP_PieceDev_Hisham\04_Access_Modifires\bin\Debug\net9.0\04_Access_Modifires.pdb
+E:\c# file\OOP_PieceDev_Hisham\04_Access_Modifires\obj\Debug\net9.0\04_Access_Modifires.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\04_Access_Modifires\obj\Debug\net9.0\04_Access_Modifires.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\04_Access_Modifires\obj\Debug\net9.0\04_Access_Modifires.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\04_Access_Modifires\obj\Debug\net9.0\04_Access_Modifires.csproj.CoreCompileInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\04_Access_Modifires\obj\Debug\net9.0\04_Access_Modifires.dll
+E:\c# file\OOP_PieceDev_Hisham\04_Access_Modifires\obj\Debug\net9.0\refint\04_Access_Modifires.dll
+E:\c# file\OOP_PieceDev_Hisham\04_Access_Modifires\obj\Debug\net9.0\04_Access_Modifires.pdb
+E:\c# file\OOP_PieceDev_Hisham\04_Access_Modifires\obj\Debug\net9.0\04_Access_Modifires.genruntimeconfig.cache
+E:\c# file\OOP_PieceDev_Hisham\04_Access_Modifires\obj\Debug\net9.0\ref\04_Access_Modifires.dll

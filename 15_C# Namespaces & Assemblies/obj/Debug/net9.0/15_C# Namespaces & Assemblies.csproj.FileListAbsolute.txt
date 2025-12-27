@@ -1,0 +1,18 @@
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\obj\Debug\net9.0\15_C# Namespaces & Assemblies.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\obj\Debug\net9.0\15_C# Namespaces & Assemblies.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\obj\Debug\net9.0\15_C# Namespaces & Assemblies.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\obj\Debug\net9.0\15_C# Namespaces & Assemblies.csproj.CoreCompileInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\bin\Debug\net9.0\15_C# Namespaces & Assemblies.exe
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\bin\Debug\net9.0\15_C# Namespaces & Assemblies.deps.json
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\bin\Debug\net9.0\15_C# Namespaces & Assemblies.runtimeconfig.json
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\bin\Debug\net9.0\15_C# Namespaces & Assemblies.dll
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\bin\Debug\net9.0\15_C# Namespaces & Assemblies.pdb
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\obj\Debug\net9.0\15_C# Namespaces & Assemblies.dll
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\obj\Debug\net9.0\refint\15_C# Namespaces & Assemblies.dll
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\obj\Debug\net9.0\15_C# Namespaces & Assemblies.pdb
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\obj\Debug\net9.0\15_C# Namespaces & Assemblies.genruntimeconfig.cache
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\obj\Debug\net9.0\ref\15_C# Namespaces & Assemblies.dll
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\obj\Debug\net9.0\15_C# Namespaces & Assemblies.csproj.AssemblyReference.cache
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\obj\Debug\net9.0\15_C# Na.30F8ADDA.Up2Date
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\bin\Debug\net9.0\15_Dll_EmployeeLibrary.dll
+E:\c# file\OOP_PieceDev_Hisham\15_C# Namespaces & Assemblies\bin\Debug\net9.0\15_Dll_EmployeeLibrary.pdb

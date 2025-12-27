@@ -1,0 +1,14 @@
+E:\c# file\OOP_PieceDev_Hisham\14 _C# Files I_O\bin\Debug\net9.0\14 _C# Files I_O.exe
+E:\c# file\OOP_PieceDev_Hisham\14 _C# Files I_O\bin\Debug\net9.0\14 _C# Files I_O.deps.json
+E:\c# file\OOP_PieceDev_Hisham\14 _C# Files I_O\bin\Debug\net9.0\14 _C# Files I_O.runtimeconfig.json
+E:\c# file\OOP_PieceDev_Hisham\14 _C# Files I_O\bin\Debug\net9.0\14 _C# Files I_O.dll
+E:\c# file\OOP_PieceDev_Hisham\14 _C# Files I_O\bin\Debug\net9.0\14 _C# Files I_O.pdb
+E:\c# file\OOP_PieceDev_Hisham\14 _C# Files I_O\obj\Debug\net9.0\14 _C# Files I_O.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\14 _C# Files I_O\obj\Debug\net9.0\14 _C# Files I_O.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\14 _C# Files I_O\obj\Debug\net9.0\14 _C# Files I_O.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\14 _C# Files I_O\obj\Debug\net9.0\14 _C# Files I_O.csproj.CoreCompileInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\14 _C# Files I_O\obj\Debug\net9.0\14 _C# Files I_O.dll
+E:\c# file\OOP_PieceDev_Hisham\14 _C# Files I_O\obj\Debug\net9.0\refint\14 _C# Files I_O.dll
+E:\c# file\OOP_PieceDev_Hisham\14 _C# Files I_O\obj\Debug\net9.0\14 _C# Files I_O.pdb
+E:\c# file\OOP_PieceDev_Hisham\14 _C# Files I_O\obj\Debug\net9.0\14 _C# Files I_O.genruntimeconfig.cache
+E:\c# file\OOP_PieceDev_Hisham\14 _C# Files I_O\obj\Debug\net9.0\ref\14 _C# Files I_O.dll

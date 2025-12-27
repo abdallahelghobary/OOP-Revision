@@ -1,0 +1,14 @@
+E:\c# file\OOP_PieceDev_Hisham\16_C#Object Initializers & Extension Methods\bin\Debug\net9.0\16_C#Object Initializers & Extension Methods.exe
+E:\c# file\OOP_PieceDev_Hisham\16_C#Object Initializers & Extension Methods\bin\Debug\net9.0\16_C#Object Initializers & Extension Methods.deps.json
+E:\c# file\OOP_PieceDev_Hisham\16_C#Object Initializers & Extension Methods\bin\Debug\net9.0\16_C#Object Initializers & Extension Methods.runtimeconfig.json
+E:\c# file\OOP_PieceDev_Hisham\16_C#Object Initializers & Extension Methods\bin\Debug\net9.0\16_C#Object Initializers & Extension Methods.dll
+E:\c# file\OOP_PieceDev_Hisham\16_C#Object Initializers & Extension Methods\bin\Debug\net9.0\16_C#Object Initializers & Extension Methods.pdb
+E:\c# file\OOP_PieceDev_Hisham\16_C#Object Initializers & Extension Methods\obj\Debug\net9.0\16_C#Object Initializers & Extension Methods.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\16_C#Object Initializers & Extension Methods\obj\Debug\net9.0\16_C#Object Initializers & Extension Methods.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\16_C#Object Initializers & Extension Methods\obj\Debug\net9.0\16_C#Object Initializers & Extension Methods.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\16_C#Object Initializers & Extension Methods\obj\Debug\net9.0\16_C#Object Initializers & Extension Methods.csproj.CoreCompileInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\16_C#Object Initializers & Extension Methods\obj\Debug\net9.0\16_C#Object Initializers & Extension Methods.dll
+E:\c# file\OOP_PieceDev_Hisham\16_C#Object Initializers & Extension Methods\obj\Debug\net9.0\refint\16_C#Object Initializers & Extension Methods.dll
+E:\c# file\OOP_PieceDev_Hisham\16_C#Object Initializers & Extension Methods\obj\Debug\net9.0\16_C#Object Initializers & Extension Methods.pdb
+E:\c# file\OOP_PieceDev_Hisham\16_C#Object Initializers & Extension Methods\obj\Debug\net9.0\16_C#Object Initializers & Extension Methods.genruntimeconfig.cache
+E:\c# file\OOP_PieceDev_Hisham\16_C#Object Initializers & Extension Methods\obj\Debug\net9.0\ref\16_C#Object Initializers & Extension Methods.dll

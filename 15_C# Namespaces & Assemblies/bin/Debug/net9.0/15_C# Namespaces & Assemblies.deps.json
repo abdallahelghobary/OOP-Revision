@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "15_C# Namespaces & Assemblies/1.0.0": {
+        "dependencies": {
+          "15_Dll_EmployeeLibrary": "1.0.0"
+        },
+        "runtime": {
+          "15_C# Namespaces & Assemblies.dll": {}
+        }
+      },
+      "15_Dll_EmployeeLibrary/1.0.0": {
+        "runtime": {
+          "15_Dll_EmployeeLibrary.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "15_C# Namespaces & Assemblies/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "15_Dll_EmployeeLibrary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

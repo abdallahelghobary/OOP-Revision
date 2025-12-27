@@ -1,0 +1,14 @@
+E:\c# file\OOP_PieceDev_Hisham\08_Abstraction\bin\Debug\net9.0\08_Abstraction.exe
+E:\c# file\OOP_PieceDev_Hisham\08_Abstraction\bin\Debug\net9.0\08_Abstraction.deps.json
+E:\c# file\OOP_PieceDev_Hisham\08_Abstraction\bin\Debug\net9.0\08_Abstraction.runtimeconfig.json
+E:\c# file\OOP_PieceDev_Hisham\08_Abstraction\bin\Debug\net9.0\08_Abstraction.dll
+E:\c# file\OOP_PieceDev_Hisham\08_Abstraction\bin\Debug\net9.0\08_Abstraction.pdb
+E:\c# file\OOP_PieceDev_Hisham\08_Abstraction\obj\Debug\net9.0\08_Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\08_Abstraction\obj\Debug\net9.0\08_Abstraction.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\08_Abstraction\obj\Debug\net9.0\08_Abstraction.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\08_Abstraction\obj\Debug\net9.0\08_Abstraction.csproj.CoreCompileInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\08_Abstraction\obj\Debug\net9.0\08_Abstraction.dll
+E:\c# file\OOP_PieceDev_Hisham\08_Abstraction\obj\Debug\net9.0\refint\08_Abstraction.dll
+E:\c# file\OOP_PieceDev_Hisham\08_Abstraction\obj\Debug\net9.0\08_Abstraction.pdb
+E:\c# file\OOP_PieceDev_Hisham\08_Abstraction\obj\Debug\net9.0\08_Abstraction.genruntimeconfig.cache
+E:\c# file\OOP_PieceDev_Hisham\08_Abstraction\obj\Debug\net9.0\ref\08_Abstraction.dll

@@ -1,0 +1,14 @@
+E:\c# file\OOP_PieceDev_Hisham\13_Static_Types\bin\Debug\net9.0\13_Static_Types.exe
+E:\c# file\OOP_PieceDev_Hisham\13_Static_Types\bin\Debug\net9.0\13_Static_Types.deps.json
+E:\c# file\OOP_PieceDev_Hisham\13_Static_Types\bin\Debug\net9.0\13_Static_Types.runtimeconfig.json
+E:\c# file\OOP_PieceDev_Hisham\13_Static_Types\bin\Debug\net9.0\13_Static_Types.dll
+E:\c# file\OOP_PieceDev_Hisham\13_Static_Types\bin\Debug\net9.0\13_Static_Types.pdb
+E:\c# file\OOP_PieceDev_Hisham\13_Static_Types\obj\Debug\net9.0\13_Static_Types.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\13_Static_Types\obj\Debug\net9.0\13_Static_Types.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\13_Static_Types\obj\Debug\net9.0\13_Static_Types.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\13_Static_Types\obj\Debug\net9.0\13_Static_Types.csproj.CoreCompileInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\13_Static_Types\obj\Debug\net9.0\13_Static_Types.dll
+E:\c# file\OOP_PieceDev_Hisham\13_Static_Types\obj\Debug\net9.0\refint\13_Static_Types.dll
+E:\c# file\OOP_PieceDev_Hisham\13_Static_Types\obj\Debug\net9.0\13_Static_Types.pdb
+E:\c# file\OOP_PieceDev_Hisham\13_Static_Types\obj\Debug\net9.0\13_Static_Types.genruntimeconfig.cache
+E:\c# file\OOP_PieceDev_Hisham\13_Static_Types\obj\Debug\net9.0\ref\13_Static_Types.dll

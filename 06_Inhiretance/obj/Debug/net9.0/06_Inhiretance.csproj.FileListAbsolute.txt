@@ -1,0 +1,14 @@
+E:\c# file\OOP_PieceDev_Hisham\06_Inhiretance\bin\Debug\net9.0\06_Inhiretance.exe
+E:\c# file\OOP_PieceDev_Hisham\06_Inhiretance\bin\Debug\net9.0\06_Inhiretance.deps.json
+E:\c# file\OOP_PieceDev_Hisham\06_Inhiretance\bin\Debug\net9.0\06_Inhiretance.runtimeconfig.json
+E:\c# file\OOP_PieceDev_Hisham\06_Inhiretance\bin\Debug\net9.0\06_Inhiretance.dll
+E:\c# file\OOP_PieceDev_Hisham\06_Inhiretance\bin\Debug\net9.0\06_Inhiretance.pdb
+E:\c# file\OOP_PieceDev_Hisham\06_Inhiretance\obj\Debug\net9.0\06_Inhiretance.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\06_Inhiretance\obj\Debug\net9.0\06_Inhiretance.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\06_Inhiretance\obj\Debug\net9.0\06_Inhiretance.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\06_Inhiretance\obj\Debug\net9.0\06_Inhiretance.csproj.CoreCompileInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\06_Inhiretance\obj\Debug\net9.0\06_Inhiretance.dll
+E:\c# file\OOP_PieceDev_Hisham\06_Inhiretance\obj\Debug\net9.0\refint\06_Inhiretance.dll
+E:\c# file\OOP_PieceDev_Hisham\06_Inhiretance\obj\Debug\net9.0\06_Inhiretance.pdb
+E:\c# file\OOP_PieceDev_Hisham\06_Inhiretance\obj\Debug\net9.0\06_Inhiretance.genruntimeconfig.cache
+E:\c# file\OOP_PieceDev_Hisham\06_Inhiretance\obj\Debug\net9.0\ref\06_Inhiretance.dll

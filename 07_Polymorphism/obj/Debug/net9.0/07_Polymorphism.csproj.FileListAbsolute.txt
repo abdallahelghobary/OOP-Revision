@@ -1,0 +1,14 @@
+E:\c# file\OOP_PieceDev_Hisham\07_Polymorphism\obj\Debug\net9.0\07_Polymorphism.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\07_Polymorphism\obj\Debug\net9.0\07_Polymorphism.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\07_Polymorphism\obj\Debug\net9.0\07_Polymorphism.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\07_Polymorphism\obj\Debug\net9.0\07_Polymorphism.csproj.CoreCompileInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\07_Polymorphism\bin\Debug\net9.0\07_Polymorphism.exe
+E:\c# file\OOP_PieceDev_Hisham\07_Polymorphism\bin\Debug\net9.0\07_Polymorphism.deps.json
+E:\c# file\OOP_PieceDev_Hisham\07_Polymorphism\bin\Debug\net9.0\07_Polymorphism.runtimeconfig.json
+E:\c# file\OOP_PieceDev_Hisham\07_Polymorphism\bin\Debug\net9.0\07_Polymorphism.dll
+E:\c# file\OOP_PieceDev_Hisham\07_Polymorphism\bin\Debug\net9.0\07_Polymorphism.pdb
+E:\c# file\OOP_PieceDev_Hisham\07_Polymorphism\obj\Debug\net9.0\07_Polymorphism.dll
+E:\c# file\OOP_PieceDev_Hisham\07_Polymorphism\obj\Debug\net9.0\refint\07_Polymorphism.dll
+E:\c# file\OOP_PieceDev_Hisham\07_Polymorphism\obj\Debug\net9.0\07_Polymorphism.pdb
+E:\c# file\OOP_PieceDev_Hisham\07_Polymorphism\obj\Debug\net9.0\07_Polymorphism.genruntimeconfig.cache
+E:\c# file\OOP_PieceDev_Hisham\07_Polymorphism\obj\Debug\net9.0\ref\07_Polymorphism.dll

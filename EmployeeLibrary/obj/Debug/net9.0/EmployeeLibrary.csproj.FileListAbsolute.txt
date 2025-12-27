@@ -1,0 +1,11 @@
+E:\c# file\OOP_PieceDev_Hisham\EmployeeLibrary\bin\Debug\net9.0\EmployeeLibrary.deps.json
+E:\c# file\OOP_PieceDev_Hisham\EmployeeLibrary\bin\Debug\net9.0\EmployeeLibrary.dll
+E:\c# file\OOP_PieceDev_Hisham\EmployeeLibrary\bin\Debug\net9.0\EmployeeLibrary.pdb
+E:\c# file\OOP_PieceDev_Hisham\EmployeeLibrary\obj\Debug\net9.0\EmployeeLibrary.GeneratedMSBuildEditorConfig.editorconfig
+E:\c# file\OOP_PieceDev_Hisham\EmployeeLibrary\obj\Debug\net9.0\EmployeeLibrary.AssemblyInfoInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\EmployeeLibrary\obj\Debug\net9.0\EmployeeLibrary.AssemblyInfo.cs
+E:\c# file\OOP_PieceDev_Hisham\EmployeeLibrary\obj\Debug\net9.0\EmployeeLibrary.csproj.CoreCompileInputs.cache
+E:\c# file\OOP_PieceDev_Hisham\EmployeeLibrary\obj\Debug\net9.0\EmployeeLibrary.dll
+E:\c# file\OOP_PieceDev_Hisham\EmployeeLibrary\obj\Debug\net9.0\refint\EmployeeLibrary.dll
+E:\c# file\OOP_PieceDev_Hisham\EmployeeLibrary\obj\Debug\net9.0\EmployeeLibrary.pdb
+E:\c# file\OOP_PieceDev_Hisham\EmployeeLibrary\obj\Debug\net9.0\ref\EmployeeLibrary.dll
